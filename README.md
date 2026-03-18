@@ -20,6 +20,5 @@ I specialize in:
 Open to freelance work and collaborations.
 
 ### Contact
-- Instagram: [@x.mani.dev](https://www.instagram.com/x.mani.dev/)
 - Email: aminemani.freelance@gmail.com
 
